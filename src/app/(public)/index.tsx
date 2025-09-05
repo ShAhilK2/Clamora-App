@@ -1,15 +1,7 @@
-import { Text, View } from "react-native";
+import SignIn from "@/src/components/clerk/SignIn";
 
 export default function Index() {
   return (
-    <View
-      style={{
-        flex: 1,
-        justifyContent: "center",
-        alignItems: "center",
-      }}
-    >
-      <Text className="text-3xl text-red-600 text-center">Clamora App Hello Public</Text>
-    </View>
+   <SignIn signUpUrl="/sign-up" scheme="clamora" homeUrl="(protected)"/>
   );
 }

@@ -1,3 +1,4 @@
+import SignOutButton from "@/src/components/clerk/SignOutButton";
 import { Text, View } from "react-native";
 
 export default function Index() {
@@ -9,7 +10,8 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Text className="text-3xl text-red-600 text-center">Clamora App Hello Protected</Text>
+      <Text className="text-3xl text-red-600 text-center">hOME</Text>
+      <SignOutButton />
     </View>
   );
 }

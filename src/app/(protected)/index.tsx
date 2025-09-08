@@ -10,6 +10,7 @@ export default function Index() {
         alignItems: "center",
       }}
     >
+
       <Text className="text-3xl text-red-600 text-center">hOME</Text>
       <SignOutButton />
     </View>
